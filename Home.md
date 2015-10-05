@@ -1,4 +1,4 @@
-Welcome to the main wiki!
+# ### Welcome to the Gac App Club wiki!
 
 This is going to be where we store our app ideas. I am going to make it so anyone can add a page to this. And then every page should have a section for comments where we can give each other feed back on the ideas or design choices.
 
