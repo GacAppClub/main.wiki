@@ -7,3 +7,5 @@ As this page matures we will be able to have a big wiki full of random ideas.
 Look at the "Example" page for the format. 
 
 ### **Comments:**
+
+**Andy:** Wow this is a really cool page, I hope others use it!
